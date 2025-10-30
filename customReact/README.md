@@ -16,7 +16,7 @@
     )
 
  - Now, what are evaluated expressions.
-  - While using jsx tags, we write like this <h1> Hello {ans} </h1>
+  - While using jsx tags, we write like this "<h1> Hello {ans} </h1>"
   - Here anything inside {} will be considered a variable and an evaluated expression, meaning we can't write elaborated code inside it, 
   it just provides us the final variable which we want it to carry or display
   - Like here store const ans = "World"; and later on it will be rendered like Hello World
